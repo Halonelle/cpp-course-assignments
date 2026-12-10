@@ -1,0 +1,15 @@
+# Compiled programs
+*.exe
+*.out
+*.o
+*.obj
+assignment[1-6]
+
+# VS Code Code Runner temp files
+tempCodeRunnerFile.*
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
